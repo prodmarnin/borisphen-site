@@ -1,0 +1,21 @@
+Борисфен — кафе-бар на Фонтанке
+================================
+
+Шрифты
+------
+Unbounded (Google Fonts, SIL Open Font License 1.1) — OFL-Unbounded.txt
+Golos Text (Google Fonts, SIL Open Font License 1.1) — OFL-GolosText.txt
+
+Фотографии (Unsplash License, https://unsplash.com/license)
+-----------------------------------------------------------
+hero-interior.webp      https://unsplash.com/photos/photo-1514933651103-005eec06c04b
+atmosphere-bar.webp     https://unsplash.com/photos/photo-1555396273-367ea4eb4db5
+dish-platter.webp       https://unsplash.com/photos/photo-1504674900247-0877df9cc836
+dish-ribs.webp          https://unsplash.com/photos/photo-1544025162-d76694265947
+bar-cocktail.webp       https://unsplash.com/photos/photo-1470337458703-46ad1756a187
+wine-toast.webp         https://unsplash.com/photos/photo-1510812431401-41d2bd2722f3
+gallery-table.webp      https://unsplash.com/photos/photo-1414235077428-338989a2e8c0
+dessert.webp            https://unsplash.com/photos/photo-1551024506-0bccd828d307
+dish-pasta.webp         https://unsplash.com/photos/photo-1621996346565-e3dbc646d9a9
+
+Изображения уменьшены и перекодированы в WebP для веба.
