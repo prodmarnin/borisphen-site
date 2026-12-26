@@ -4,6 +4,9 @@
 - Язык страниц — русский; заголовки, alt-тексты и подписи должны оставаться осмысленными.
 - Секреты (SSH-пароли, API-токены, ссылки подписок и ключи клиентов) в репозиторий не попадают.
 - Правки `nginx.conf` синхронизировать с `/etc/nginx/sites-available/borisphen.ru` на VPS; после деплоя обязательно `nginx -t` и `systemctl reload nginx`.
+- Сайт публикуется на GitHub Pages (`prodmarnin/borisphen-site`, ветка `main`): после правок commit + push; `CNAME` (`borisphen.ru`) и `.nojekyll` не удалять.
+- DNS apex `borisphen.ru` указывает на GitHub Pages; не менять A-записи `@`/`www` без необходимости (VPN-конфиги используют `a1.borisphen.ru`).
+- Сертификат `borisphen.ru` на VPS продлевается только по DNS-01 (`dns_cf`, токен в `/root/.acme.sh/account.conf`); HTTP-01 для apex не работает.
 - Не менять порт `127.0.0.1:10443` без обновления `target` в трёх REALITY-inbound'ах (443, 8443, 9443) на основном VPS.
 - Новые изображения переводить в WebP и дописывать источник в `CREDITS.txt`; новые шрифты — только с OFL-лицензией рядом.
 - После правок проверять страницу с реального HTTPS (`https://borisphen.ru/`) и на мобильной ширине.
