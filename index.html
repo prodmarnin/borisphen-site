@@ -5,12 +5,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Борисфен — кафе-бар на Фонтанке</title>
   <meta name="description" content="«Борисфен» — кафе-бар на набережной Фонтанки в Санкт-Петербурге. Еда на огне, сезонные продукты, вино, настойки и длинные вечера.">
-  <meta name="theme-color" content="#10211f">
+  <meta name="theme-color" content="#fbfaf7">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://borisphen.ru/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Борисфен">
+  <meta property="og:title" content="Борисфен — кафе-бар на Фонтанке">
+  <meta property="og:description" content="Еда на огне, сезонные продукты, вино и длинные вечера на набережной Фонтанки, 24.">
+  <meta property="og:url" content="https://borisphen.ru/">
+  <meta property="og:image" content="https://borisphen.ru/assets/img/hero-interior.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/golos-text-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts/font.css">
   <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Борисфен",
+    "url": "https://borisphen.ru/",
+    "image": "https://borisphen.ru/assets/img/hero-interior.webp",
+    "servesCuisine": ["Русская", "Европейская", "Еда на огне"],
+    "priceRange": "₽₽",
+    "acceptsReservations": true,
+    "email": "hello@borisphen.ru",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "набережная реки Фонтанки, 24",
+      "addressLocality": "Санкт-Петербург",
+      "addressCountry": "RU"
+    },
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "12:00", "closes": "00:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "12:00", "closes": "02:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "23:00"}
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти к содержанию</a>
@@ -18,11 +53,11 @@
   <header class="site-header">
     <div class="shell header-inner">
       <a class="logo" href="#top" aria-label="Борисфен — на главную">
-        <svg class="logo-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
-          <circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="2"/>
-          <path d="M7 21c4-4 7-4 11 0s7 4 11 0 5-3 8-1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
-          <path d="M9 28c3.5-3 6.5-3 10 0s6.5 3 10 0 4-2 6-1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".6"/>
-          <path d="M20 7c2.8 3.1 4.1 5.5 4.1 7.7 0 2.4-1.8 4.3-4.1 4.3s-4.1-1.9-4.1-4.3C15.9 12.5 17.2 10.1 20 7Z" fill="currentColor"/>
+        <svg class="logo-mark" viewBox="0 0 40 40" width="34" height="34" aria-hidden="true">
+          <rect width="40" height="40" rx="12" fill="currentColor"/>
+          <circle cx="20" cy="20" r="12.5" fill="none" stroke="oklch(0.78 0.14 80)" stroke-width="1.8"/>
+          <path d="M10 21c3.2-3 5.7-3 8.8 0s5.6 3 8.8 0 4-2.4 6.4-.8" fill="none" stroke="oklch(0.97 0.01 95)" stroke-width="2.1" stroke-linecap="round"/>
+          <path d="M20 8.5c1.9 2.2 2.8 3.8 2.8 5.3 0 1.7-1.2 3-2.8 3s-2.8-1.3-2.8-3c0-1.5.9-3.1 2.8-5.3Z" fill="oklch(0.78 0.14 80)"/>
         </svg>
         <span class="logo-name">Борисфен</span>
       </a>
@@ -30,52 +65,74 @@
         <a href="#menu">Меню</a>
         <a href="#kitchen">Кухня</a>
         <a href="#bar">Бар</a>
+        <a href="#gallery">Атмосфера</a>
         <a href="#evenings">Вечера</a>
         <a href="#visit">Контакты</a>
       </nav>
-      <a class="button button-small" href="#visit">Забронировать</a>
+      <div class="header-actions">
+        <a class="button button-small button-header" href="#visit">Забронировать</a>
+        <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <img class="hero-bg" src="assets/img/hero-interior.webp" width="1800" height="1350" alt="Барная стойка кафе-бара «Борисфен» в тёплом вечернем свете" fetchpriority="high">
-      <div class="hero-shade" aria-hidden="true"></div>
-      <div class="shell hero-content">
-        <p class="hero-kicker">кафе-бар на Фонтанке</p>
-        <h1 id="hero-title"><span>Огонь, вода</span><span>и длинный вечер</span></h1>
-        <p class="hero-lead">Готовим на углях, наливаем вино и не торопим. «Борисфен» — место на набережной, куда приходят на ужин, а остаются до последнего гостя.</p>
-        <div class="hero-actions">
-          <a class="button" href="#visit">Забронировать стол</a>
-          <a class="button button-ghost" href="#menu">Смотреть меню</a>
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="hero-tag"><span class="tag-dot" aria-hidden="true"></span>Кафе-бар на Фонтанке</p>
+          <h1 id="hero-title">
+            <span class="line"><span style="--i:0">Огонь, вода</span></span>
+            <span class="line"><span style="--i:1">и длинный вечер</span></span>
+          </h1>
+          <p class="hero-lead">Готовим на углях, наливаем вино и не торопим. «Борисфен» — место на набережной, куда приходят на ужин, а остаются до последнего гостя.</p>
+          <div class="hero-actions">
+            <a class="button" href="#visit">Забронировать стол</a>
+            <a class="button button-tonal" href="#menu">Смотреть меню</a>
+          </div>
+          <dl class="hero-facts">
+            <div>
+              <dt>Адрес</dt>
+              <dd>наб. Фонтанки, 24</dd>
+            </div>
+            <div>
+              <dt>Сегодня</dt>
+              <dd>12:00 — 00:00</dd>
+            </div>
+            <div>
+              <dt>Кухня</dt>
+              <dd>до 23:30</dd>
+            </div>
+          </dl>
         </div>
-        <dl class="hero-facts">
-          <div>
-            <dt>Адрес</dt>
-            <dd>Санкт-Петербург, наб. Фонтанки, 24</dd>
-          </div>
-          <div>
-            <dt>Сегодня</dt>
-            <dd>12:00 — 00:00</dd>
-          </div>
-          <div>
-            <dt>Кухня</dt>
-            <dd>до 23:30</dd>
-          </div>
-        </dl>
+        <div class="hero-visual">
+          <figure class="hero-frame">
+            <img class="hero-bg" src="assets/img/hero-interior.webp" width="1800" height="1350" alt="Барная стойка кафе-бара «Борисфен» в тёплом вечернем свете" fetchpriority="high">
+            <figcaption class="hero-badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <span>Вечерний зал</span>
+              <span class="badge-sep" aria-hidden="true">·</span>
+              <span>Фонтанка, 24</span>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
     <section class="manifesto section" id="about" aria-labelledby="manifesto-title">
       <div class="shell manifesto-grid">
-        <div class="manifesto-copy">
+        <div class="manifesto-copy" data-reveal>
           <p class="section-label">О месте</p>
           <h2 id="manifesto-title">Мы любим столы, за которыми не хочется вставать.</h2>
-          <p>Борисфен — древнее имя реки. Для нас это кафе-бар на набережной, где у воды встречаются огонь, сезонные продукты и разговоры без спешки.</p>
-          <p>В кухне — рыба, мясо на углях, овощи с дымком и паста. В баре — вино, домашние настойки и коктейли, которые приятно пить медленно. Приходите вдвоём, большой компанией или один за стойку: место найдётся для всех.</p>
+          <div class="prose">
+            <p>Борисфен — древнее имя реки. Для нас это кафе-бар на набережной, где у воды встречаются огонь, сезонные продукты и разговоры без спешки.</p>
+            <p>В кухне — рыба, мясо на углях, овощи с дымком и паста. В баре — вино, домашние настойки и коктейли, которые приятно пить медленно. Приходите вдвоём, большой компанией или один за стойку: место найдётся для всех.</p>
+          </div>
           <a class="text-link" href="#menu">Посмотреть меню</a>
         </div>
-        <figure class="manifesto-media">
+        <figure class="manifesto-media" data-reveal style="--delay:120ms">
           <img src="assets/img/wine-toast.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Бокалы красного вина над столом в тёплом свете">
           <figcaption>Вино, настойки и повод задержаться ещё на один бокал</figcaption>
         </figure>
@@ -84,7 +141,7 @@
 
     <section class="menu section" id="menu" aria-labelledby="menu-title">
       <div class="shell">
-        <div class="section-head">
+        <div class="section-head" data-reveal>
           <div>
             <p class="section-label">Кухня и бар</p>
             <h2 id="menu-title">Меню</h2>
@@ -93,7 +150,7 @@
         </div>
 
         <div class="menu-layout">
-          <figure class="menu-feature">
+          <figure class="menu-feature" data-reveal>
             <img src="assets/img/dish-ribs.webp" width="1100" height="734" loading="lazy" decoding="async" alt="Рибай на углях с печёным луком, томатами и картофелем">
             <figcaption>
               <span class="menu-feature-name">Рибай на углях</span>
@@ -102,31 +159,41 @@
             </figcaption>
           </figure>
 
-          <div class="menu-list">
-            <div class="menu-group">
-              <h3>Начать</h3>
-              <ul class="dish-list">
-                <li><span class="dish-name">Хлеб на закваске, масло из печени трески</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">490 ₽</span></li>
-                <li><span class="dish-name">Тартар из говядины, ряженка, ржаные чипсы</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">790 ₽</span></li>
-                <li><span class="dish-name">Салат с печёной свёклой, козьим сыром и фундуком</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">690 ₽</span></li>
-              </ul>
+          <div class="menu-panel" data-reveal style="--delay:100ms">
+            <div class="segmented" role="group" aria-label="Разделы меню">
+              <span class="segmented-thumb" aria-hidden="true"></span>
+              <button type="button" aria-pressed="true" data-filter="all">Всё меню</button>
+              <button type="button" aria-pressed="false" data-filter="start">Начать</button>
+              <button type="button" aria-pressed="false" data-filter="fire">С огня</button>
+              <button type="button" aria-pressed="false" data-filter="sweet">Сладкое</button>
             </div>
 
-            <div class="menu-group">
-              <h3>С огня</h3>
-              <ul class="dish-list">
-                <li><span class="dish-name">Щёки трески, молодой горошек, соус из петрушки</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">1 090 ₽</span></li>
-                <li><span class="dish-name">Паста с крабом, боттарга и лимон</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">1 290 ₽</span></li>
-                <li><span class="dish-name">Курица на углях, печёный перец и чеснок</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">1 190 ₽</span></li>
-              </ul>
-            </div>
+            <div class="menu-groups" id="menu-groups">
+              <div class="menu-group" data-category="start">
+                <h3>Начать</h3>
+                <ul class="dish-list">
+                  <li><span class="dish-name">Хлеб на закваске, масло из печени трески</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">490 ₽</span></li>
+                  <li><span class="dish-name">Тартар из говядины, ряженка, ржаные чипсы</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">790 ₽</span></li>
+                  <li><span class="dish-name">Салат с печёной свёклой, козьим сыром и фундуком</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">690 ₽</span></li>
+                </ul>
+              </div>
 
-            <div class="menu-group">
-              <h3>Сладкое</h3>
-              <ul class="dish-list">
-                <li><span class="dish-name">Печёная груша, мороженое на ряженке, карамель</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">490 ₽</span></li>
-                <li><span class="dish-name">Шоколадный фондан, соль и оливковое масло</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">590 ₽</span></li>
-              </ul>
+              <div class="menu-group" data-category="fire">
+                <h3>С огня</h3>
+                <ul class="dish-list">
+                  <li><span class="dish-name">Щёки трески, молодой горошек, соус из петрушки</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">1 090 ₽</span></li>
+                  <li><span class="dish-name">Паста с крабом, боттарга и лимон</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">1 290 ₽</span></li>
+                  <li><span class="dish-name">Курица на углях, печёный перец и чеснок</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">1 190 ₽</span></li>
+                </ul>
+              </div>
+
+              <div class="menu-group" data-category="sweet">
+                <h3>Сладкое</h3>
+                <ul class="dish-list">
+                  <li><span class="dish-name">Печёная груша, мороженое на ряженке, карамель</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">490 ₽</span></li>
+                  <li><span class="dish-name">Шоколадный фондан, соль и оливковое масло</span><span class="dish-dots" aria-hidden="true"></span><span class="dish-price">590 ₽</span></li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
@@ -135,11 +202,11 @@
 
     <section class="kitchen section" id="kitchen" aria-labelledby="kitchen-title">
       <div class="shell kitchen-grid">
-        <figure class="kitchen-media">
+        <figure class="kitchen-media" data-reveal>
           <img src="assets/img/dish-platter.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Мясная тарелка с зеленью, свёклой и соусами на тёмном столе">
           <figcaption>Подача на доске: мясо, зелень, свёкла и острый соус</figcaption>
         </figure>
-        <div class="kitchen-copy">
+        <div class="kitchen-copy" data-reveal style="--delay:120ms">
           <p class="section-label">Кухня</p>
           <h2 id="kitchen-title">Огонь решает всё</h2>
           <p class="kitchen-lead">Мы готовим просто: хороший продукт, угли, соль и немного времени. Всё остальное — детали, которые хочется пробовать.</p>
@@ -155,19 +222,19 @@
 
     <section class="bar section" id="bar" aria-labelledby="bar-title">
       <div class="shell bar-grid">
-        <div class="bar-copy">
+        <div class="bar-copy" data-reveal>
           <p class="section-label">Бар</p>
           <h2 id="bar-title">Сначала — настойка, потом — ещё одна</h2>
-          <p>В баре живут домашние настойки, сезонные коктейли и вино, которое мы выбираем небольшими партиями. Если не хочется алкоголя — сделаем берёзовый спритц или ягодный лимонад.</p>
+          <p class="bar-lead">В баре живут домашние настойки, сезонные коктейли и вино, которое мы выбираем небольшими партиями. Если не хочется алкоголя — сделаем берёзовый спритц или ягодный лимонад.</p>
           <ul class="bar-list">
-            <li><span><strong>Борисфен сауэр</strong><small>бурбон, облепиха, лимон, белок</small></span><span>690 ₽</span></li>
-            <li><span><strong>Негрони на берёзовом соке</strong><small>джин, кампари, вермут, берёза</small></span><span>690 ₽</span></li>
-            <li><span><strong>Смородиновая настойка</strong><small>50 мл, собственного приготовления</small></span><span>390 ₽</span></li>
-            <li><span><strong>Безалкогольный берёзовый спритц</strong><small>безалкогольный аперитив, содовая, цитрус</small></span><span>490 ₽</span></li>
-            <li><span><strong>Вино по бокалам</strong><small>подборка сомелье, красное и белое</small></span><span>от 550 ₽</span></li>
+            <li><span><strong>Борисфен сауэр</strong><small>бурбон, облепиха, лимон, белок</small></span><span class="bar-price">690 ₽</span></li>
+            <li><span><strong>Негрони на берёзовом соке</strong><small>джин, кампари, вермут, берёза</small></span><span class="bar-price">690 ₽</span></li>
+            <li><span><strong>Смородиновая настойка</strong><small>50 мл, собственного приготовления</small></span><span class="bar-price">390 ₽</span></li>
+            <li><span><strong>Безалкогольный берёзовый спритц</strong><small>безалкогольный аперитив, содовая, цитрус</small></span><span class="bar-price">490 ₽</span></li>
+            <li><span><strong>Вино по бокалам</strong><small>подборка сомелье, красное и белое</small></span><span class="bar-price">от 550 ₽</span></li>
           </ul>
         </div>
-        <div class="bar-media">
+        <div class="bar-media" data-reveal style="--delay:120ms">
           <figure class="bar-media-main">
             <img src="assets/img/bar-cocktail.webp" width="1000" height="668" loading="lazy" decoding="async" alt="Коктейль с апельсиновой цедрой наливают в стакан на барной стойке">
           </figure>
@@ -176,9 +243,9 @@
       </div>
     </section>
 
-    <section class="gallery section" aria-labelledby="gallery-title">
+    <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
       <div class="shell">
-        <div class="section-head">
+        <div class="section-head" data-reveal>
           <div>
             <p class="section-label">Атмосфера</p>
             <h2 id="gallery-title">Вечер в «Борисфене»</h2>
@@ -186,20 +253,28 @@
           <p class="section-note">Тёплый свет, открытая кухня и столы у окна. Загляните на бокал — или сразу на ужин.</p>
         </div>
         <div class="gallery-grid">
-          <figure class="gallery-item gallery-wide">
-            <img src="assets/img/atmosphere-bar.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Зал кафе-бара с деревянными столами, высокими окнами и открытой кухней">
+          <figure class="gallery-item gallery-wide" data-reveal>
+            <button class="gallery-open" type="button" aria-label="Открыть фото: зал днём">
+              <img src="assets/img/atmosphere-bar.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Зал кафе-бара с деревянными столами, высокими окнами и открытой кухней">
+            </button>
             <figcaption>Зал днём: много света и большие окна</figcaption>
           </figure>
-          <figure class="gallery-item">
-            <img src="assets/img/gallery-table.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Сервированный стол с бокалами вина и горячим блюдом">
+          <figure class="gallery-item" data-reveal style="--delay:80ms">
+            <button class="gallery-open" type="button" aria-label="Открыть фото: ужин при свечах">
+              <img src="assets/img/gallery-table.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Сервированный стол с бокалами вина и горячим блюдом">
+            </button>
             <figcaption>Ужин при свечах</figcaption>
           </figure>
-          <figure class="gallery-item gallery-tall">
-            <img src="assets/img/dessert.webp" width="1000" height="1250" loading="lazy" decoding="async" alt="Десерт с мороженым, политый карамелью">
+          <figure class="gallery-item gallery-tall" data-reveal style="--delay:120ms">
+            <button class="gallery-open" type="button" aria-label="Открыть фото: десерт с карамелью">
+              <img src="assets/img/dessert.webp" width="1000" height="1250" loading="lazy" decoding="async" alt="Десерт с мороженым, политый карамелью">
+            </button>
             <figcaption>Карамель и мороженое на ряженке</figcaption>
           </figure>
-          <figure class="gallery-item">
-            <img src="assets/img/dish-pasta.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Паста с томатным соусом на белой тарелке">
+          <figure class="gallery-item" data-reveal style="--delay:160ms">
+            <button class="gallery-open" type="button" aria-label="Открыть фото: паста">
+              <img src="assets/img/dish-pasta.webp" width="1000" height="1000" loading="lazy" decoding="async" alt="Паста с томатным соусом на белой тарелке">
+            </button>
             <figcaption>Паста, которая просит ещё хлеба</figcaption>
           </figure>
         </div>
@@ -208,32 +283,36 @@
 
     <section class="evenings section" id="evenings" aria-labelledby="evenings-title">
       <div class="shell">
-        <div class="section-head">
+        <div class="section-head" data-reveal>
           <div>
             <p class="section-label">Афиша</p>
             <h2 id="evenings-title">Что происходит по вечерам</h2>
           </div>
           <p class="section-note">Столики на ужины и дегустации лучше бронировать заранее — особенно на пятницу и субботу.</p>
         </div>
-        <ol class="event-list">
-          <li>
+        <ol class="event-grid">
+          <li class="event-card" data-reveal>
             <span class="event-day">Среда</span>
-            <div class="event-main"><h3>Винные среды</h3><p>Пять бокалов из подборки сомелье и небольшие закуски к каждому.</p></div>
+            <h3>Винные среды</h3>
+            <p>Пять бокалов из подборки сомелье и небольшие закуски к каждому.</p>
             <span class="event-price">2 900 ₽</span>
           </li>
-          <li>
+          <li class="event-card" data-reveal style="--delay:80ms">
             <span class="event-day">Четверг</span>
-            <div class="event-main"><h3>Ужин с шефом</h3><p>Сет из пяти подач с огня. Начало в 19:30, количество мест ограничено.</p></div>
+            <h3>Ужин с шефом</h3>
+            <p>Сет из пяти подач с огня. Начало в 19:30, количество мест ограничено.</p>
             <span class="event-price">4 500 ₽</span>
           </li>
-          <li>
+          <li class="event-card" data-reveal style="--delay:120ms">
             <span class="event-day">Пятница и суббота</span>
-            <div class="event-main"><h3>Пластинки до двух</h3><p>DJ за стойкой, коктейли и музыка, под которую не сидится на месте. С 22:00.</p></div>
+            <h3>Пластинки до двух</h3>
+            <p>DJ за стойкой, коктейли и музыка, под которую не сидится на месте. С 22:00.</p>
             <span class="event-price">Вход свободный</span>
           </li>
-          <li>
+          <li class="event-card" data-reveal style="--delay:160ms">
             <span class="event-day">Воскресенье</span>
-            <div class="event-main"><h3>Поздний завтрак</h3><p>Яичница на углях, вафли, свежая выпечка и игристое с 12:00 до 16:00.</p></div>
+            <h3>Поздний завтрак</h3>
+            <p>Яичница на углях, вафли, свежая выпечка и игристое с 12:00 до 16:00.</p>
             <span class="event-price">Меню завтрака</span>
           </li>
         </ol>
@@ -242,11 +321,10 @@
 
     <section class="visit section" id="visit" aria-labelledby="visit-title">
       <div class="shell visit-grid">
-        <div class="visit-copy">
+        <div class="visit-copy" data-reveal>
           <p class="section-label">Контакты</p>
           <h2 id="visit-title">Приходите на Фонтанку</h2>
           <p class="visit-lead">Столы у окна и на веранде разбирают быстро. Оставьте заявку — ответим и подтвердим бронь.</p>
-
           <dl class="visit-details">
             <div>
               <dt>Адрес</dt>
@@ -263,7 +341,7 @@
           </dl>
         </div>
 
-        <form class="booking-form" action="mailto:hello@borisphen.ru" method="post" enctype="text/plain" aria-labelledby="booking-title">
+        <form class="booking-form" action="mailto:hello@borisphen.ru" method="post" enctype="text/plain" aria-labelledby="booking-title" data-reveal style="--delay:120ms">
           <h2 id="booking-title">Забронировать стол</h2>
           <div class="form-row">
             <label>
@@ -310,22 +388,199 @@
 
   <footer class="site-footer">
     <div class="shell footer-inner">
-      <a class="logo logo-footer" href="#top" aria-label="Борисфен — наверх">
-        <span class="logo-name">Борисфен</span>
-      </a>
-      <p>Кафе-бар на Фонтанке. Еда на огне, вино и длинные вечера.</p>
+      <div class="footer-brand">
+        <a class="logo logo-footer" href="#top" aria-label="Борисфен — наверх">
+          <span class="logo-name">Борисфен</span>
+        </a>
+        <p>Кафе-бар на Фонтанке. Еда на огне, вино и длинные вечера.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="#menu">Меню</a>
+        <a href="#kitchen">Кухня</a>
+        <a href="#bar">Бар</a>
+        <a href="#evenings">Вечера</a>
+        <a href="#visit">Контакты</a>
+      </nav>
       <p class="footer-meta">© 2026 «Борисфен». Фото: Unsplash</p>
     </div>
   </footer>
 
+  <dialog class="mobile-menu" id="mobile-menu" aria-label="Меню сайта">
+    <div class="sheet-inner">
+      <div class="sheet-head">
+        <a class="logo" href="#top" aria-label="Борисфен — на главную">
+          <span class="logo-name">Борисфен</span>
+        </a>
+        <button class="sheet-close" type="button" aria-label="Закрыть меню">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <nav class="mobile-nav" aria-label="Мобильная навигация">
+        <a href="#menu" style="--i:0">Меню</a>
+        <a href="#kitchen" style="--i:1">Кухня</a>
+        <a href="#bar" style="--i:2">Бар</a>
+        <a href="#gallery" style="--i:3">Атмосфера</a>
+        <a href="#evenings" style="--i:4">Вечера</a>
+        <a href="#visit" style="--i:5">Контакты</a>
+      </nav>
+      <a class="button button-wide" href="#visit">Забронировать стол</a>
+      <p class="sheet-meta">наб. Фонтанки, 24 · 12:00 — 00:00</p>
+    </div>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр фотографии">
+    <div class="lightbox-frame">
+      <button class="lightbox-close" type="button" aria-label="Закрыть просмотр">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </button>
+      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+      <div class="lightbox-bar">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <div class="lightbox-nav">
+          <button class="lightbox-prev" type="button" aria-label="Предыдущее фото">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="lightbox-next" type="button" aria-label="Следующее фото">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="snackbar" id="snackbar" role="status" aria-live="polite"></div>
+
   <script>
     (() => {
+      const root = document.documentElement;
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+      /* Шапка: тень при прокрутке */
+      const onScroll = () => root.classList.toggle('is-scrolled', window.scrollY > 12);
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      /* Появление секций при прокрутке */
+      const revealEls = Array.from(document.querySelectorAll('[data-reveal]'));
+      if ('IntersectionObserver' in window && !reduceMotion.matches) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+        revealEls.forEach((el) => io.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      /* Мобильное меню (нижний лист) */
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuToggle = document.querySelector('.menu-toggle');
+      const openMenu = () => {
+        if (!mobileMenu || mobileMenu.open) return;
+        mobileMenu.showModal();
+        menuToggle.setAttribute('aria-expanded', 'true');
+      };
+      const closeMenu = () => {
+        if (!mobileMenu || !mobileMenu.open) return;
+        mobileMenu.close();
+      };
+      menuToggle?.addEventListener('click', openMenu);
+      mobileMenu?.addEventListener('close', () => {
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+      mobileMenu?.querySelector('.sheet-close')?.addEventListener('click', closeMenu);
+      mobileMenu?.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMenu));
+      mobileMenu?.addEventListener('click', (e) => {
+        if (e.target === mobileMenu) closeMenu();
+      });
+
+      /* Сегментированные фильтры меню */
+      const segmented = document.querySelector('.segmented');
+      if (segmented) {
+        const thumb = segmented.querySelector('.segmented-thumb');
+        const buttons = Array.from(segmented.querySelectorAll('button'));
+        const groups = Array.from(document.querySelectorAll('.menu-group'));
+        const moveThumb = (btn) => {
+          if (!thumb || !btn) return;
+          thumb.style.width = `${btn.offsetWidth}px`;
+          thumb.style.transform = `translateX(${btn.offsetLeft - 4}px)`;
+        };
+        const applyFilter = (filter) => {
+          buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filter === filter)));
+          groups.forEach((g) => {
+            g.hidden = filter !== 'all' && g.dataset.category !== filter;
+          });
+          const active = buttons.find((b) => b.dataset.filter === filter);
+          moveThumb(active);
+        };
+        buttons.forEach((btn) => {
+          btn.addEventListener('click', () => applyFilter(btn.dataset.filter));
+        });
+        const active = buttons.find((b) => b.getAttribute('aria-pressed') === 'true') || buttons[0];
+        requestAnimationFrame(() => moveThumb(active));
+        window.addEventListener('resize', () => moveThumb(buttons.find((b) => b.getAttribute('aria-pressed') === 'true')));
+      }
+
+      /* Галерея — лайтбокс */
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+      let lightboxIndex = 0;
+      const showPhoto = (index) => {
+        const item = galleryItems[index];
+        if (!item) return;
+        const img = item.querySelector('img');
+        const cap = item.querySelector('figcaption');
+        lightboxIndex = (index + galleryItems.length) % galleryItems.length;
+        if (lightboxImg && img) {
+          lightboxImg.src = img.currentSrc || img.src;
+          lightboxImg.alt = img.alt;
+        }
+        if (lightboxCaption && cap) lightboxCaption.textContent = cap.textContent;
+      };
+      galleryItems.forEach((item, index) => {
+        item.querySelector('.gallery-open')?.addEventListener('click', () => {
+          showPhoto(index);
+          lightbox?.showModal();
+        });
+      });
+      lightbox?.querySelector('.lightbox-close')?.addEventListener('click', () => lightbox.close());
+      lightbox?.querySelector('.lightbox-prev')?.addEventListener('click', () => showPhoto(lightboxIndex - 1));
+      lightbox?.querySelector('.lightbox-next')?.addEventListener('click', () => showPhoto(lightboxIndex + 1));
+      lightbox?.addEventListener('click', (e) => {
+        if (e.target === lightbox) lightbox.close();
+      });
+      lightbox?.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft') showPhoto(lightboxIndex - 1);
+        if (e.key === 'ArrowRight') showPhoto(lightboxIndex + 1);
+      });
+
+      /* Бронирование: дата не в прошлом + snackbar */
       const form = document.querySelector('.booking-form');
-      if (!form) return;
-      form.addEventListener('submit', (event) => {
+      const dateInput = form?.querySelector('input[name="date"]');
+      if (dateInput) {
+        const now = new Date();
+        const pad = (n) => String(n).padStart(2, '0');
+        dateInput.min = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+      }
+      const snackbar = document.getElementById('snackbar');
+      let snackbarTimer;
+      const showSnackbar = (text) => {
+        if (!snackbar) return;
+        snackbar.textContent = text;
+        snackbar.classList.add('is-visible');
+        clearTimeout(snackbarTimer);
+        snackbarTimer = setTimeout(() => snackbar.classList.remove('is-visible'), 4200);
+      };
+      form?.addEventListener('submit', (event) => {
         event.preventDefault();
+        if (!form.reportValidity()) return;
         const data = new FormData(form);
-        const subject = 'Бронирование стола — Борисфен';
         const lines = [
           `Имя: ${data.get('name') || ''}`,
           `Контакт: ${data.get('contact') || ''}`,
@@ -334,11 +589,29 @@
           `Гостей: ${data.get('guests') || ''}`,
           `Пожелания: ${data.get('wishes') || '—'}`
         ];
-        const link = `mailto:hello@borisphen.ru?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
+        const link = `mailto:hello@borisphen.ru?subject=${encodeURIComponent('Бронирование стола — Борисфен')}&body=${encodeURIComponent(lines.join('\n'))}`;
         const note = document.getElementById('form-note');
         if (note) note.textContent = 'Открываем почтовый клиент с готовым письмом…';
+        showSnackbar('Открываем почтовый клиент с готовой заявкой');
         window.location.href = link;
       });
+
+      /* Ripple на кнопках (Material) */
+      if (!reduceMotion.matches) {
+        document.querySelectorAll('.button').forEach((btn) => {
+          btn.addEventListener('pointerdown', (e) => {
+            const rect = btn.getBoundingClientRect();
+            const size = Math.max(rect.width, rect.height) * 2;
+            const ripple = document.createElement('span');
+            ripple.className = 'ripple';
+            ripple.style.width = ripple.style.height = `${size}px`;
+            ripple.style.left = `${e.clientX - rect.left - size / 2}px`;
+            ripple.style.top = `${e.clientY - rect.top - size / 2}px`;
+            btn.appendChild(ripple);
+            ripple.addEventListener('animationend', () => ripple.remove());
+          });
+        });
+      }
     })();
   </script>
 </body>

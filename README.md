@@ -9,9 +9,9 @@ Xray на основном VPS отдаёт обычным HTTPS-клиента�
 
 ## Структура
 
-- `index.html` — разметка страницы, встроенный скрипт брони (открывает почтовый клиент).
-- `assets/css/style.css` — дизайн-токены, типографика, секции, адаптив, reduced-motion.
-- `assets/fonts/` — локальные шрифты Unbounded и Golos Text (OFL 1.1) + `font.css`.
+- `index.html` — разметка страницы, JSON-LD, встроенный скрипт: мобильное меню, фильтр меню, лайтбокс галереи, форма брони через `mailto:`.
+- `assets/css/style.css` — светлая тема, дизайн-токены, типографика, секции, адаптив, motion (Material 3 easing, reduced-motion).
+- `assets/fonts/` — локальные шрифты Golos Text и Unbounded (OFL 1.1) + `font.css` (в заголовках используется Golos Text).
 - `assets/img/` — WebP-изображения и favicon (источники и лицензии — в `CREDITS.txt`).
 - `nginx.conf` — конфиг nginx на VPS: HTTP 80 (ACME + редирект), HTTPS только на `127.0.0.1:10443`.
 - `CREDITS.txt` — атрибуция шрифтов и фотографий (Unsplash License).
